@@ -1,4 +1,5 @@
 Content Delivery Network
+
 As a Content Delivery Network, we would like:
 1.	To be able to receive common media containers for all LIVE and VOD content being submitted to our network for distribution. Having a single media container for a given asset:
 a.	increases the cache efficiency (since only one copy must compete for space at the edge and mid-tiers) which in turn increases delivery quality-of-service.
@@ -12,6 +13,7 @@ e.	removes the requirement for dynamic packaging services, thereby simplifying d
 5.	For these common media containers to allow multiple DRM solutions to be used concurrently to protect the encapsulated media content, reducing the storage and caching footprint for encrypted content.
 
 Content Distributor
+
 As a Content Distributor, we would like:
 1.	To be able to produce common media containers that fully contain and temporally align the video, audio, text, and images associated with a content presentation to simplify and consolidate the implementation of a rich presentation experience on device.
 2.	To be able to produce common media containers that enable seamless adaptive switching of video and audio streams on a device in response to changes in the device runtime environment.
